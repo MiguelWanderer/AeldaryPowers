@@ -50,21 +50,84 @@
       },
       "Guide": {
         "Name": "Guía: Ventaja en ataques a distancia",
-        "Label": "Guía"
+        "Advantage": "Guía: Ventaja en ataques a distancia",
+        "Reverse": "Invertir una tirada fallida de Proyectiles (una vez por asalto)",
+        "ResolveReverse": "Aplicar la inversión de Guía",
+        "ResetReverse": "Restablecer el uso por asalto de Guía"
       },
       "Doom": {
         "Name": "Fatalidad: Ventaja a los ataques",
-        "Label": "Fatalidad"
+        "Label": "Fatalidad",
+        "Penetration": "+2 Penetración contra este objetivo"
       },
       "Fortune": {
         "Name": "Fortuna: reducir daño",
         "Label": "Fortuna"
+      },
+      "Quicken": {
+        "Name": "Acelerar",
+        "Label": "Acelerar: +2 a la Velocidad terrestre",
+        "MovePrompt": "Realiza ahora la acción de Movimiento gratuita. El movimiento del token debe completarse manualmente."
+      },
+      "Restrain": {
+        "Name": "Refrenar",
+        "Label": "Refrenar: reducir Velocidad terrestre",
+        "MovePrompt": "La Velocidad terrestre baja un rango. El GM debe aplicar la mitad del movimiento y prohibir Correr o Destrabarse."
+      },
+      "Executioner": {
+        "Name": "Verdugo",
+        "Primary": "Aplicar 6 + SL de daño (ignora Armadura mundana)",
+        "Chain": "Aplicar 4 + SL de daño de rebote a un segundo enemigo",
+        "KillTitle": "Verdugo",
+        "KillPrompt": "¿Este objetivo murió por Verdugo? Confirma para habilitar el daño de rebote contra otro objetivo.",
+        "ChainUnavailable": "El rebote de Verdugo no está disponible. Confirma la muerte del primer objetivo y selecciona otro enemigo a corto alcance."
+      },
+      "MindWar": {
+        "Name": "Guerra Mental",
+        "Label": "Resolver la prueba de Voluntad y aplicar Guerra Mental"
+      },
+      "EldritchStorm": {
+        "Name": "Tormenta Sobrenatural",
+        "Label": "Aplicar 8 + SL de daño, Derribado y una prueba de Fortitud"
+      },
+      "ShardsOfLight": {
+        "Name": "Fragmentos de Luz",
+        "Label": "Aplicar 3 + SL de daño y una prueba de Reflejos"
+      },
+      "GazeOfYnnead": {
+        "Name": "Mirada de Ynnead",
+        "Label": "Aplicar 5 + SL de daño (ignora Armadura)",
+        "KillTitle": "Mirada de Ynnead",
+        "KillPrompt": "¿Este objetivo murió por Mirada de Ynnead? Confirma para reducir en 2 la Carga Disforme del lanzador."
+      },
+      "ShieldOfYnnead": {
+        "Name": "Escudo de Ynnead",
+        "TrackScene": "Registrar la duración de escena de Escudo de Ynnead",
+        "Boost": "Aumentar Escudo de Ynnead a +4 de Armadura tras una muerte",
+        "KillTitle": "Escudo de Ynnead",
+        "KillPrompt": "¿Murió un aliado dentro de esta aura? Confirma para aumentar la Armadura de todos los aliados afectados a +4 hasta el final de la escena."
+      },
+      "AncestorsGrace": {
+        "Name": "Gracia de los Ancestros",
+        "Label": "Ventaja en ataques y pruebas de habilidad"
+      },
+      "WordOfThePhoenix": {
+        "Name": "Palabra del Fénix",
+        "Label": "Curar, revivir y eliminar una condición",
+        "ReviveTitle": "Palabra del Fénix",
+        "RevivePrompt": "¿Este aliado quedó incapacitado durante este asalto? Confirma para restaurarlo con 1 Herida restante.",
+        "RemoveConditionTitle": "Palabra del Fénix",
+        "RemoveCondition": "Eliminar condición",
+        "Bleeding": "Sangrando",
+        "Stunned": "Aturdido",
+        "Prone": "Derribado"
       }
     },
     "Notifications": {
       "AutomationAddFailed": "No se pudo automatizar el poder {name}. Revisa la consola.",
       "SustainedEffectsCleanupFailed": "No se pudieron retirar todos los efectos psíquicos de {name}. Revisa la consola.",
-      "DeletedPowerCleanupFailed": "No se pudieron retirar todos los efectos de {name}. Revisa la consola."
+      "DeletedPowerCleanupFailed": "No se pudieron retirar todos los efectos de {name}. Revisa la consola.",
+      "ShieldResetFailed": "No se pudo restablecer Escudo de Ynnead al final de la escena. Revisa la consola."
     }
   }
 }

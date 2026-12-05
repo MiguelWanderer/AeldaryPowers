@@ -50,21 +50,84 @@
       },
       "Guide": {
         "Name": "Guide: Advantage on ranged attacks",
-        "Label": "Guide"
+        "Advantage": "Guide: Advantage on ranged attacks",
+        "Reverse": "Reverse a failed Ranged test (once per round)",
+        "ResolveReverse": "Apply Guide's die reversal",
+        "ResetReverse": "Reset Guide's once-per-round use"
       },
       "Doom": {
         "Name": "Doom: Advantage on attacks",
-        "Label": "Doom"
+        "Label": "Doom",
+        "Penetration": "+2 Penetration against this target"
       },
       "Fortune": {
         "Name": "Fortune: Reduce damage",
         "Label": "Fortune"
+      },
+      "Quicken": {
+        "Name": "Quicken",
+        "Label": "Quicken: +2 land speed",
+        "MovePrompt": "Take the free movement action now. Token movement must be completed manually."
+      },
+      "Restrain": {
+        "Name": "Restrain",
+        "Label": "Restrain: reduce land speed",
+        "MovePrompt": "Land speed is reduced by one rank. The GM must enforce half movement and prevent Run or Disengage actions."
+      },
+      "Executioner": {
+        "Name": "Executioner",
+        "Primary": "Apply 6 + SL damage (ignore mundane Armour)",
+        "Chain": "Apply 4 + SL jump damage to a second enemy",
+        "KillTitle": "Executioner",
+        "KillPrompt": "Did this target die from Executioner? Confirm to enable the jump damage on another target.",
+        "ChainUnavailable": "Executioner's jump is not available. Confirm the first target died, and select a different enemy in short range."
+      },
+      "MindWar": {
+        "Name": "Mind War",
+        "Label": "Resolve the Willpower test and apply Mind War"
+      },
+      "EldritchStorm": {
+        "Name": "Eldritch Storm",
+        "Label": "Apply 8 + SL damage, Prone, and a Fortitude test"
+      },
+      "ShardsOfLight": {
+        "Name": "Shards of Light",
+        "Label": "Apply 3 + SL damage and a Reflexes test"
+      },
+      "GazeOfYnnead": {
+        "Name": "Gaze of Ynnead",
+        "Label": "Apply 5 + SL damage (ignore Armour)",
+        "KillTitle": "Gaze of Ynnead",
+        "KillPrompt": "Did this target die from Gaze of Ynnead? Confirm to reduce the caster's Warp Charge by 2."
+      },
+      "ShieldOfYnnead": {
+        "Name": "Shield of Ynnead",
+        "TrackScene": "Track Shield of Ynnead's scene duration",
+        "Boost": "Raise Shield of Ynnead to +4 Armour after a death",
+        "KillTitle": "Shield of Ynnead",
+        "KillPrompt": "Did an ally die within this aura? Confirm to raise all affected allies' Armour to +4 until the scene ends."
+      },
+      "AncestorsGrace": {
+        "Name": "Ancestors' Grace",
+        "Label": "Advantage on attacks and skill tests"
+      },
+      "WordOfThePhoenix": {
+        "Name": "Word of the Phoenix",
+        "Label": "Heal, revive, and remove a condition",
+        "ReviveTitle": "Word of the Phoenix",
+        "RevivePrompt": "Was this ally incapacitated this round? Confirm to restore them with 1 Wound remaining.",
+        "RemoveConditionTitle": "Word of the Phoenix",
+        "RemoveCondition": "Remove condition",
+        "Bleeding": "Bleeding",
+        "Stunned": "Stunned",
+        "Prone": "Prone"
       }
     },
     "Notifications": {
       "AutomationAddFailed": "Could not automate power {name}. Check the console.",
       "SustainedEffectsCleanupFailed": "Could not remove all psychic effects for {name}. Check the console.",
-      "DeletedPowerCleanupFailed": "Could not remove all effects for {name}. Check the console."
+      "DeletedPowerCleanupFailed": "Could not remove all effects for {name}. Check the console.",
+      "ShieldResetFailed": "Could not reset Shield of Ynnead at the end of the scene. Check the console."
     }
   }
 }
