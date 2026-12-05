@@ -1,12 +1,12 @@
-# Aeldari Psychic Powers
+# Aeldari Powers and Character Options
 
 This module targets Foundry VTT 14 and the Imperium Maledictum system.
 
 ## Install
 
-Copy this folder into Foundry's `Data/modules` directory, restart Foundry, and enable **Aeldari Psychic Powers** in a world using Imperium Maledictum.
+Copy this folder into Foundry's `Data/modules` directory, restart Foundry, and enable **Aeldari Powers and Character Options** in a world using Imperium Maledictum.
 
-The module registers four additional discipline labels. The system's existing Power item and Power Test remain responsible for rolling and tracking Warp Charge.
+The module registers four additional discipline labels and provides Aeldari character options. The system's existing Power item and Power Test remain responsible for rolling and tracking Warp Charge.
 
 ## Localization
 
@@ -21,6 +21,14 @@ Foundry VTT 11 and later use database folders for module compendia, so the impor
 3. Select `data/aeldari-psychic-powers.import.json`.
 
 Foundry 14 stores module compendia as database folders; the pack itself must be created in Foundry, which then updates the module manifest. The JSON contains 24 Power Items. `hard` is the system's difficulty key for -20, and `special` marks durations expressed in the notes.
+
+## Import Aeldari Character Options
+
+The character options are provided as `data/aeldari-character-options.import.json`. Create or unlock an Item compendium with Module Maker, then use **Import Data** on the compendium and select this file. It contains four native Origin Items, 21 Faction Items, eight native Role Items, and 11 Talent records.
+
+Origins, Factions, and Roles use Imperium Maledictum's built-in Item types and can be selected in its character creator. Faction tables are not linked to Origins yet, so choose a Faction manually. Role Items configure three skill advances and two specialisation choices; suggested talents are listed in each Role's notes and must be selected manually. Equipment choices are not embedded yet. The Exodite Origin and Faction packages are explicitly provisional and need playtesting.
+
+Imperium Maledictum has no native Path Item type, so each Path is represented by a zero-cost Talent record. A character starts on one Path and completes it after spending 1,000 XP on its listed Characteristics, Skills, and Specialisations. Switching Paths costs 100 XP; the number of completed Paths is limited by (Fellowship Bonus + Intelligence Bonus) / 2. Spending another 1,000 XP after completion makes the character Lost on that Path; this is permanent, and a completed Path cannot be revisited. Track XP and these states manually. The source draft does not define whether Exodites use these Paths, so that remains a GM decision. The free **Fisiología Aeldari** Talent records the common +5 Agility and Fast speed, which must also be applied manually. Characteristic and skill keys in the import file follow the system's current data model.
 
 ## Automation
 

@@ -1,0 +1,2017 @@
+[
+  {
+    "_id": "aeldari000000101",
+    "name": "Origen Aeldari: Corsario",
+    "type": "origin",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "equipment": {
+        "list": []
+      },
+      "talents": {
+        "list": []
+      },
+      "factionTable": {},
+      "characteristics": {
+        "base": "ag",
+        "choices": [
+          "bs",
+          "tgh",
+          "wil"
+        ]
+      },
+      "skills": {
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Corsario: +5 Agilidad y elige +5 a Habilidad de Proyectiles, Resistencia o Voluntad. El bono universal Aeldari de +5 a Agilidad y Velocidad Rápida se registra por separado con el talento gratuito <em>Fisiología Aeldari</em>; este detalle requiere aplicación manual.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000102",
+    "name": "Origen Aeldari: Asuryani",
+    "type": "origin",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "equipment": {
+        "list": []
+      },
+      "talents": {
+        "list": []
+      },
+      "factionTable": {},
+      "characteristics": {
+        "base": "wil",
+        "choices": [
+          "per",
+          "int",
+          "ag"
+        ]
+      },
+      "skills": {
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Asuryani de mundo astronave: +5 Voluntad y elige +5 a Percepción, Inteligencia o Agilidad. El bono universal Aeldari de +5 a Agilidad y Velocidad Rápida se registra por separado con el talento gratuito <em>Fisiología Aeldari</em>; este detalle requiere aplicación manual.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000103",
+    "name": "Origen Aeldari: Drukhari",
+    "type": "origin",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "equipment": {
+        "list": []
+      },
+      "talents": {
+        "list": []
+      },
+      "factionTable": {},
+      "characteristics": {
+        "base": "tgh",
+        "choices": [
+          "ws",
+          "str",
+          "fel"
+        ]
+      },
+      "skills": {
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Drukhari: +5 Resistencia y elige +5 a Habilidad de Armas, Fuerza o Empatía. El bono universal Aeldari de +5 a Agilidad y Velocidad Rápida se registra por separado con el talento gratuito <em>Fisiología Aeldari</em>; este detalle requiere aplicación manual.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000104",
+    "name": "Origen Aeldari: Exodita",
+    "type": "origin",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "equipment": {
+        "list": []
+      },
+      "talents": {
+        "list": []
+      },
+      "factionTable": {},
+      "characteristics": {
+        "base": "tgh",
+        "choices": [
+          "ag",
+          "per",
+          "wil"
+        ]
+      },
+      "skills": {
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Exodita: paquete inicial propuesto de +5 Resistencia y una elección entre Agilidad, Percepción o Voluntad. Propuesta provisional para revisión de balance. El bono universal Aeldari de +5 a Agilidad y Velocidad Rápida se registra por separado con el talento gratuito <em>Fisiología Aeldari</em>; este detalle requiere aplicación manual.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000105",
+    "name": "Fisiología Aeldari (registro manual)",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Rasgo de especie Aeldari.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p>Rasgo común para todos los Aeldari: aplica +5 a Agilidad y Velocidad Rápida en la ficha. El sistema actual no automatiza este bono desde este ítem; añádelo una sola vez por personaje.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000201",
+    "name": "Facción Asuryani: Alaitoc",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Red de exploradores e inteligencia; orientada a tiro, sigilo y reconocimiento.</p>",
+        "characteristics": {
+          "base": "bs",
+          "value": 5,
+          "choices": [
+            "per",
+            "ag",
+            "int"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "awareness",
+            "navigation",
+            "ranged",
+            "reflexes",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000202",
+    "name": "Facción Asuryani: Biel-Tan",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Cultura marcial y militante, centrada en combate directo y defensa de su legado.</p>",
+        "characteristics": {
+          "base": "tgh",
+          "value": 5,
+          "choices": [
+            "ws",
+            "str",
+            "per"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "fortitude",
+            "melee",
+            "presence",
+            "ranged",
+            "reflexes"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000203",
+    "name": "Facción Asuryani: Iyanden",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Mundo astronave marcado por la pérdida; sus supervivientes dependen de la memoria y la tenacidad.</p>",
+        "characteristics": {
+          "base": "fel",
+          "value": 5,
+          "choices": [
+            "wil",
+            "tgh",
+            "int"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "discipline",
+            "intuition",
+            "medicae",
+            "piloting",
+            "rapport",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000204",
+    "name": "Facción Asuryani: Saim-Hann",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Clanes veloces que favorecen movilidad, pilotaje y acciones audaces.</p>",
+        "characteristics": {
+          "base": "ag",
+          "value": 5,
+          "choices": [
+            "int",
+            "per",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "dexterity",
+            "melee",
+            "piloting",
+            "reflexes",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000205",
+    "name": "Facción Asuryani: Ulthwé",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Tradición cercana a los Videntes, la disciplina psíquica y la previsión.</p>",
+        "characteristics": {
+          "base": "wil",
+          "value": 5,
+          "choices": [
+            "per",
+            "ag",
+            "int"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "discipline",
+            "lore",
+            "navigation",
+            "presence",
+            "rapport"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000206",
+    "name": "Facción Asuryani: Mundo Astronave Perdido",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Comunidad superviviente que combina recursos escasos con una identidad propia.</p>",
+        "characteristics": {
+          "base": "wil",
+          "value": 5,
+          "choices": [
+            "ws",
+            "bs",
+            "str",
+            "tgh",
+            "ag",
+            "int",
+            "per",
+            "fel"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "awareness",
+            "discipline",
+            "fortitude",
+            "piloting",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000207",
+    "name": "Facción Drukhari: Kábala del Corazón Negro",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Poder político y alianzas cambiantes dentro de Commorragh.</p>",
+        "characteristics": {
+          "base": "fel",
+          "value": 5,
+          "choices": [
+            "str",
+            "per",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "discipline",
+            "fortitude",
+            "intuition",
+            "presence",
+            "rapport"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000208",
+    "name": "Facción Drukhari: Kábala de la Lengua Envenenada",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Intriga, engaño y operaciones que debilitan a rivales desde las sombras.</p>",
+        "characteristics": {
+          "base": "int",
+          "value": 5,
+          "choices": [
+            "ag",
+            "per",
+            "fel"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "dexterity",
+            "intuition",
+            "logic",
+            "rapport",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000209",
+    "name": "Facción Drukhari: Kábala del Cráneo Desollado",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Asaltos veloces y dominio de incursiones desde vehículos.</p>",
+        "characteristics": {
+          "base": "per",
+          "value": 5,
+          "choices": [
+            "bs",
+            "tgh",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "melee",
+            "navigation",
+            "piloting",
+            "ranged",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000210",
+    "name": "Facción Drukhari: Kábala de la Rosa Obsidiana",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Especialistas en armamento y precisión, con una cultura exigente.</p>",
+        "characteristics": {
+          "base": "wil",
+          "value": 5,
+          "choices": [
+            "ws",
+            "ag",
+            "int"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "discipline",
+            "fortitude",
+            "melee",
+            "ranged",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000211",
+    "name": "Facción Drukhari: Culto de la Lucha",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Gladiadores que convierten la velocidad y el espectáculo en armas.</p>",
+        "characteristics": {
+          "base": "fel",
+          "value": 5,
+          "choices": [
+            "ws",
+            "tgh",
+            "ag"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "awareness",
+            "discipline",
+            "melee",
+            "presence",
+            "reflexes"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000212",
+    "name": "Facción Drukhari: Culto de la Hoja Maldita",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Combatientes disciplinados que favorecen precisión, resistencia y acecho.</p>",
+        "characteristics": {
+          "base": "per",
+          "value": 5,
+          "choices": [
+            "ag",
+            "int",
+            "fel"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "fortitude",
+            "intuition",
+            "melee",
+            "rapport",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000213",
+    "name": "Facción Drukhari: Culto del Pesar Rojo",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Asaltantes de gran movilidad que buscan imponerse mediante ataques rápidos.</p>",
+        "characteristics": {
+          "base": "ag",
+          "value": 5,
+          "choices": [
+            "per",
+            "bs",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "discipline",
+            "piloting",
+            "ranged",
+            "reflexes",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000214",
+    "name": "Facción Drukhari: Profetas de la Carne",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Artesanos del dolor y la modificación corporal.</p>",
+        "characteristics": {
+          "base": "tgh",
+          "value": 5,
+          "choices": [
+            "int",
+            "fel",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "discipline",
+            "fortitude",
+            "lore",
+            "medicae",
+            "presence"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000215",
+    "name": "Facción Drukhari: Credo Oscuro",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Fanáticos del terror y la coerción, con métodos brutales.</p>",
+        "characteristics": {
+          "base": "wil",
+          "value": 5,
+          "choices": [
+            "int",
+            "str",
+            "tgh"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "discipline",
+            "fortitude",
+            "medicae",
+            "melee",
+            "reflexes",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000216",
+    "name": "Facción Drukhari: Coven de los Doce",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Coven especializado en experimentación, conocimiento y resistencia.</p>",
+        "characteristics": {
+          "base": "int",
+          "value": 5,
+          "choices": [
+            "tgh",
+            "per",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "fortitude",
+            "intuition",
+            "lore",
+            "medicae",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000217",
+    "name": "Facción Corsaria: Saqueadores Arcanos",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Corsarios que combinan planificación, pilotaje y ataques a distancia.</p>",
+        "characteristics": {
+          "base": "fel",
+          "value": 5,
+          "choices": [
+            "ag",
+            "per",
+            "bs"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "navigation",
+            "piloting",
+            "ranged",
+            "reflexes",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000218",
+    "name": "Facción Corsaria: Saqueadores Celestes",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Asaltantes de abordaje y combate móvil, capaces de operar en el vacío.</p>",
+        "characteristics": {
+          "base": "str",
+          "value": 5,
+          "choices": [
+            "ag",
+            "ws",
+            "tgh"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "fortitude",
+            "navigation",
+            "presence",
+            "piloting",
+            "reflexes"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000219",
+    "name": "Facción Corsaria: Saqueadores Ojo de Acero",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Corsarios de precisión y sigilo con experiencia entre las estrellas.</p>",
+        "characteristics": {
+          "base": "wil",
+          "value": 5,
+          "choices": [
+            "ag",
+            "per",
+            "fel"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "dexterity",
+            "discipline",
+            "lore",
+            "piloting",
+            "reflexes",
+            "stealth"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000220",
+    "name": "Facción Corsaria: Hermandad Sunblitz",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Hermandad de combate agresivo que combina asaltos, navegación y pilotaje.</p>",
+        "characteristics": {
+          "base": "tgh",
+          "value": 5,
+          "choices": [
+            "ag",
+            "str",
+            "wil"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "awareness",
+            "fortitude",
+            "melee",
+            "navigation",
+            "piloting",
+            "ranged"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000221",
+    "name": "Facción Exodita: Mundo y Clan",
+    "type": "faction",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "patron": {
+        "notes": "",
+        "duty": {
+          "list": []
+        },
+        "influence": {}
+      },
+      "character": {
+        "notes": "<p>Comunidad ligada a su mundo, sus ancestros y la protección de su entorno. Propuesta provisional para revisión de balance.</p>",
+        "characteristics": {
+          "base": "per",
+          "value": 5,
+          "choices": [
+            "tgh",
+            "wil",
+            "str"
+          ]
+        },
+        "advances": {
+          "value": 5,
+          "skills": [
+            "athletics",
+            "awareness",
+            "fortitude",
+            "intuition",
+            "navigation",
+            "stealth",
+            "tech"
+          ]
+        },
+        "influence": {},
+        "talents": {
+          "number": 0,
+          "options": []
+        },
+        "equipment": {
+          "number": 0,
+          "options": []
+        },
+        "solars": 0,
+        "duty": {
+          "list": []
+        }
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000301",
+    "name": "Rol Aeldari: Duelista",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "athletics",
+          "discipline",
+          "fortitude",
+          "melee",
+          "presence",
+          "reflexes"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "fortitude",
+          "melee",
+          "reflexes"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Combate cercano, esquivas y presión directa. Adecuado para luchadores de Asuryani, Drukhari y Corsarios. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Eldar Finesse, Counter Attack, Duelist, Hit and Run, Guardian. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000302",
+    "name": "Rol Aeldari: Guardián del saber",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "discipline",
+          "intuition",
+          "linguistics",
+          "lore",
+          "medicae",
+          "tech"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "linguistics",
+          "lore",
+          "tech"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Investigación, tradiciones y conocimiento antiguo. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Knowledge of the Ancients, Horrors for a Dozen Lifetimes, Distracting, Eidetic Memory, Forger. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000303",
+    "name": "Rol Aeldari: Místico",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "awareness",
+          "discipline",
+          "linguistics",
+          "lore",
+          "presence",
+          "psychic"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "awareness",
+          "linguistics",
+          "psychic"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Poder psíquico, conocimiento de runas y apoyo arcano. Requiere seguir la Senda o Sistema Psíquico correspondiente; el creador no valida este requisito. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Eldar Psyker es requisito; después elige entre Runecrafter, Condemn the Witch, Disturbing Voice, Ever Vigilant y Mental Fortress. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000304",
+    "name": "Rol Aeldari: Príncipe",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "discipline",
+          "fortitude",
+          "intuition",
+          "linguistics",
+          "presence",
+          "rapport"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "intuition",
+          "presence",
+          "rapport"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Liderazgo, negociación e influencia social. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Conspirator for the Future, Air of Authority, Exploit Vulnerability, Inspiring Presence, Overseer. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000305",
+    "name": "Rol Aeldari: Tirador",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "athletics",
+          "awareness",
+          "discipline",
+          "piloting",
+          "ranged",
+          "reflexes"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "athletics",
+          "awareness",
+          "ranged"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Combate a distancia, percepción y reposicionamiento. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Swift Reaction, Deadeye, Flanking Fire, Gunslinger, Suppressing Fire. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000306",
+    "name": "Rol Aeldari: Cantor",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "awareness",
+          "dexterity",
+          "logic",
+          "medicae",
+          "rapport",
+          "tech"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "logic",
+          "medicae",
+          "rapport"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Artesanía, hueso espectral y apoyo técnico o médico. Requiere la Senda o Sistema Psíquico correspondiente; el creador no valida este requisito. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Bone Attunement, Artistic, Attentive Servant, Bone Breaker, Chirurgeon. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000307",
+    "name": "Rol Aeldari: Errante",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "athletics",
+          "awareness",
+          "navigation",
+          "ranged",
+          "reflexes",
+          "stealth"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "navigation",
+          "ranged",
+          "stealth"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Exploración, infiltración, supervivencia y disparos precisos. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Living Amongst the Stars, Burglar, Familiar Terrain, Read Lips, Skulker. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000308",
+    "name": "Rol Aeldari: Virtuoso",
+    "type": "role",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "skills": {
+        "value": 3,
+        "list": [
+          "awareness",
+          "fortitude",
+          "lore",
+          "medicae",
+          "melee",
+          "tech"
+        ]
+      },
+      "specialisations": {
+        "value": 2,
+        "keys": [
+          "medicae",
+          "melee",
+          "tech"
+        ]
+      },
+      "equipment": {
+        "number": 0,
+        "options": []
+      },
+      "talents": {
+        "number": 0,
+        "list": []
+      },
+      "notes": {
+        "player": "<p>Modificación corporal, medicina y conocimiento anatómico. Usa el Sistema del Dolor; el creador no valida este requisito. Las elecciones de talentos y equipo se conservan como guía narrativa y se agregan manualmente; este ítem configura los avances de habilidades y especializaciones del creador de personajes. <strong>Talentos sugeridos (elige dos manualmente):</strong> Flesh Puppet, Artistic, Chirurgeon, Field Medicae, Phlebotomist. Talentos y equipo no se seleccionan automáticamente porque requieren referencias a ítems del compendio.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000401",
+    "name": "Senda: Despertar",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Disciplina del entorno y alerta.</strong></p><p>Características afines: Percepción y Agilidad. Habilidades: Atención, Reflejos. Especializaciones: Intuición (Entorno), Lógica (Investigación).</p><p><strong>Al completar:</strong> Reduce en un grado la dificultad de las pruebas de Atención, hasta Rutina.</p><p><strong>Perdido en la Senda:</strong> Obtén Ventaja en pruebas de Atención.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000402",
+    "name": "Senda: Artesano",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Creación y mantenimiento de obras y artefactos.</strong></p><p>Características afines: Inteligencia y Empatía. Habilidades: Rapport, Tecnología. Especializaciones: Cualquier especialización de Arte.</p><p><strong>Al completar:</strong> Obtén +1 SL al crear, reparar o elaborar obras.</p><p><strong>Perdido en la Senda:</strong> Al completar una elaboración, añade una mejora de calidad gratuita.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000403",
+    "name": "Senda: Mando",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Liderazgo y servicio al grupo.</strong></p><p>Características afines: Percepción y Empatía. Habilidades: Presencia, Rapport. Especializaciones: Disciplina (Miedo), Saber (Aeldari).</p><p><strong>Al completar:</strong> Obtén +1 SL al dirigir aliados o dar discursos.</p><p><strong>Perdido en la Senda:</strong> Los aliados a alcance inmediato obtienen +1 SL a sus pruebas.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000404",
+    "name": "Senda: Soñador",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Meditación, control emocional e intuición.</strong></p><p>Características afines: Percepción y Voluntad. Habilidades: Disciplina, Intuición. Especializaciones: Atención (Psíquica o Sentidos), Fortaleza (Resistencia).</p><p><strong>Al completar:</strong> Al gastar un punto de Destino para repetir una prueba, obtén Ventaja.</p><p><strong>Perdido en la Senda:</strong> Obtén Ventaja en pruebas de Disciplina.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000405",
+    "name": "Senda: Luto",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Resiliencia frente a la pérdida y al trauma.</strong></p><p>Características afines: Resistencia e Inteligencia. Habilidades: Fortaleza, Lógica. Especializaciones: Medicae (Aeldari), Presencia (Intimidación).</p><p><strong>Al completar:</strong> Reduce en 1 el resultado de Herida Crítica que recibes.</p><p><strong>Perdido en la Senda:</strong> Al calcular Heridas Críticas contra ti, tira dos veces y conserva el resultado menor.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000406",
+    "name": "Senda: Navegante",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Viaje, pilotaje y rutas de la Telaraña.</strong></p><p>Características afines: Percepción y Agilidad. Habilidades: Navegación, Pilotaje. Especializaciones: Saber (Planeta o Sector), Tecnología (Ingeniería).</p><p><strong>Al completar:</strong> Obtén +1 a las pruebas de Navegación.</p><p><strong>Perdido en la Senda:</strong> Una prueba Difícil de Navegación (Telaraña) permite percibir una entrada o salida cercana.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000407",
+    "name": "Senda: Exiliado",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Autonomía, exploración y vida fuera de la comunidad.</strong></p><p>Características afines: Resistencia y Agilidad. Habilidades: Atletismo, Sigilo. Especializaciones: Intuición (Humanos), Navegación (Superficie).</p><p><strong>Al completar:</strong> Una vez por sesión, conserva +1 SL para aplicarlo a una prueba.</p><p><strong>Perdido en la Senda:</strong> Obtén un punto de Destino gastable al inicio de cada sesión.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000408",
+    "name": "Senda: Servicio",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Cuidado, apoyo y conocimiento de las necesidades ajenas.</strong></p><p>Características afines: Percepción y Empatía. Habilidades: Medicae, Lingüística. Especializaciones: Intuición (Aeldari), Rapport (Interrogación).</p><p><strong>Al completar:</strong> Los aliados a quienes ayudas obtienen +1 SL adicional.</p><p><strong>Perdido en la Senda:</strong> Obtén Ventaja en pruebas de Intuición contra Aeldari.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000409",
+    "name": "Senda: Vidente",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Profecía, runas y manipulación psíquica.</strong></p><p>Características afines: Inteligencia y Voluntad. Habilidades: Saber, Maestría Psíquica. Especializaciones: Lingüística (Runas), Disciplina (Psíquica).</p><p><strong>Al completar:</strong> Las armas de fuerza Aeldari indicadas duplican el daño de Cargas Disformes.</p><p><strong>Perdido en la Senda:</strong> Una vez por asalto, repite gratis una prueba para manifestar un poder.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  },
+  {
+    "_id": "aeldari000000410",
+    "name": "Senda: Guerrero",
+    "type": "talent",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "requirement": {
+        "value": "Registro de Senda; progreso manual.",
+        "script": ""
+      },
+      "taken": 1,
+      "xpCost": 0,
+      "notes": {
+        "player": "<p><strong>Disciplina marcial y riesgo de quedar consumido por el camino bélico.</strong></p><p>Características afines: Habilidad de Armas y Habilidad de Proyectiles. Habilidades: Combate cuerpo a cuerpo, Combate a distancia. Especializaciones: Disciplina (Miedo), Reflejos (Esquivar).</p><p><strong>Al completar:</strong> Obtén +1 SL en ataques contra enemigos del Caos.</p><p><strong>Perdido en la Senda:</strong> Accede a las capacidades completas de la armadura de Exarca.</p><p>El registro no cobra XP ni automatiza progreso: aplica manualmente las reglas generales de Sendas descritas en el README.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    }
+  }
+]

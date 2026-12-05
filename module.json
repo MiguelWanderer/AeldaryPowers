@@ -1,8 +1,8 @@
 {
   "id": "malexp-foundryvtt",
-  "title": "Aeldari Psychic Powers",
-  "description": "Disciplines and an import file for original Aeldari psychic powers in Imperium Maledictum.",
-  "version": "0.4.0",
+  "title": "Aeldari Powers and Character Options",
+  "description": "Aeldari psychic powers, origins, factions, roles, and paths for Imperium Maledictum.",
+  "version": "0.5.0",
   "compatibility": {
     "minimum": 14,
     "verified": 14
