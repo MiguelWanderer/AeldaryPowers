@@ -1,0 +1,674 @@
+[
+  {
+    "_id": "aeldari000000001",
+    "name": "Ocultar / Revelar (Conceal / Reveal)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 3,
+      "difficulty": "routine",
+      "range": "medium",
+      "target": "Aliado o enemigo; objetivo y criaturas a corto alcance de él",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p><strong>Ocultar (Aliado):</strong> El objetivo y los aliados a corto alcance de él ganan Cobertura Ligera, o mejoran su cobertura actual en un grado. Los ataques a distancia contra ellos sufren Desventaja.</p><p><strong>Revelar (Enemigo):</strong> El objetivo y los enemigos a corto alcance de él pierden los bonos de cobertura y sigilo. Los ataques contra ellos ganan Ventaja.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000002",
+    "name": "Envalentonar (Embolden)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 3,
+      "difficulty": "challenging",
+      "range": "medium",
+      "target": "Un aliado",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Elimina las condiciones Asustado y Acobardado. El objetivo obtiene Ventaja en todas las tiradas de Disciplina y Voluntad durante 1 minuto.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000003",
+    "name": "Aterrorizar (Horrify)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 3,
+      "difficulty": "challenging",
+      "range": "medium",
+      "target": "Un enemigo",
+      "duration": "instant",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>El objetivo realiza una tirada enfrentada de Voluntad contra tus SL. Si falla, gana la condición Asustado; si falla por 3 o más SL, también gana Acobardado.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000004",
+    "name": "Potenciar / Drenar (Enhance / Drain)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "short",
+      "target": "Aliado o enemigo",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p><strong>Potenciar (Aliado):</strong> El objetivo obtiene +10 a Habilidad de Armas y +1 SL en sus tiradas de ataque cuerpo a cuerpo.</p><p><strong>Drenar (Enemigo):</strong> El objetivo sufre -10 a Habilidad de Armas y -1 SL en sus tiradas de combate cuerpo a cuerpo.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000005",
+    "name": "Proteger / Maldecir (Protect / Jinx)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "medium",
+      "target": "Aliado o enemigo",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p><strong>Proteger (Aliado):</strong> Aumenta la Armadura del objetivo en +2, más +1 por cada 2 SL adicionales.</p><p><strong>Maldecir (Enemigo):</strong> Reduce la Armadura del objetivo en -2, más -1 por cada 2 SL adicionales, hasta un mínimo de 0. Si usa un campo de fuerza, debe repetir los éxitos críticos de salvación.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000006",
+    "name": "Acelerar / Refrenar (Quicken / Restrain)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "difficult",
+      "range": "medium",
+      "target": "Aliado o enemigo",
+      "duration": "special",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p><strong>Acelerar (Aliado):</strong> El objetivo realiza inmediatamente una acción de Movimiento gratuita fuera de su turno y obtiene +2 a Velocidad durante su próximo turno.</p><p><strong>Refrenar (Enemigo):</strong> La Velocidad del objetivo se reduce a la mitad y no puede Correr ni Destrabarse hasta el final de su próximo turno.</p><p><em>Duración: 1 asalto.</em></p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000007",
+    "name": "Vigorizar / Enervar (Empower / Enervate)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runebattle",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "short",
+      "target": "Aliado o enemigo",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p><strong>Vigorizar (Aliado):</strong> Los ataques cuerpo a cuerpo del objetivo infligen +2 de Daño, más +1 por cada 2 SL adicionales.</p><p><strong>Enervar (Enemigo):</strong> Los ataques cuerpo a cuerpo del objetivo infligen -2 de Daño, más -1 por cada 2 SL adicionales, hasta un mínimo de 1.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000008",
+    "name": "Guía (Guide)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "long",
+      "target": "Un aliado",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>El objetivo obtiene Ventaja en todas sus tiradas de Habilidad de Proyectiles y puede invertir el resultado de los dados en una tirada fallida por asalto.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000009",
+    "name": "Fatalidad (Doom)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "long",
+      "target": "Un enemigo",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Todos los ataques realizados contra el objetivo marcado obtienen Ventaja y aumentan su Penetración en +2.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000010",
+    "name": "Fortuna (Fortune)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "medium",
+      "target": "Un aliado",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Siempre que el objetivo sufra daño, puede tirar 1d10 por cada punto de su Bonificador de Voluntad. Por cada resultado de 7 o más, reduce el daño entrante en 2 puntos.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000011",
+    "name": "Verdugo (Executioner)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "medium",
+      "target": "Un enemigo; puede saltar a otro enemigo a corto alcance",
+      "duration": "instant",
+      "damage": {"base": "6", "characteristic": "", "SL": true, "ignoreAP": true},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Ataque psíquico: inflige 6 + SL de Daño e ignora Armadura mundana. Si mata al objetivo, la energía salta automáticamente a otro enemigo a corto alcance del primero y le inflige 4 + SL de Daño.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000012",
+    "name": "Guerra Mental (Mind War)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 6,
+      "difficulty": "hard",
+      "range": "medium",
+      "target": "Un enemigo",
+      "duration": "instant",
+      "damage": {"base": "0", "characteristic": "", "SL": true, "ignoreAP": true},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Realiza una tirada enfrentada de Maestría Psíquica contra la Voluntad del objetivo. Si ganas, infliges 1d10 + diferencia de SL de Daño, ignorando toda Armadura, y el objetivo queda Aturdido durante 1 asalto.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000013",
+    "name": "Tormenta Sobrenatural (Eldritch Storm)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "runesfate",
+      "minorSpecialisation": "",
+      "rating": 7,
+      "difficulty": "hard",
+      "range": "long",
+      "target": "Área: Explosión Grande; todos los enemigos",
+      "duration": "instant",
+      "damage": {"base": "8", "characteristic": "", "SL": true, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Todos los enemigos en el área sufren 8 + SL de Daño y quedan Derribados. Además, deben superar una tirada de Fortitud o quedar Aturdidos durante 1 asalto.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000014",
+    "name": "Niebla de Sueños (Fog of Dreams)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 3,
+      "difficulty": "challenging",
+      "range": "medium",
+      "target": "Un aliado",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Los enemigos fuera de corto alcance no pueden fijar como objetivo directo al aliado elegido a menos que superen una tirada enfrentada de Intuición contra tus SL.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000015",
+    "name": "Espejo de Mentes (Mirror of Minds)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "difficult",
+      "range": "medium",
+      "target": "Un enemigo",
+      "duration": "sustained",
+      "damage": {"base": "4", "characteristic": "", "SL": true, "ignoreAP": true},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Al lanzar el poder y al inicio de cada turno del objetivo, ambos realizan una tirada enfrentada de Voluntad. Cada vez que el enemigo pierda, sufre 4 + SL de Daño mental directo, que ignora Armadura, y Desventaja en su turno. Duración máxima: 3 asaltos.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000016",
+    "name": "Fragmentos de Luz (Shards of Light)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "medium",
+      "target": "Área: Explosión Media; enemigos en el área",
+      "duration": "instant",
+      "damage": {"base": "3", "characteristic": "", "SL": true, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Los enemigos en el área sufren 3 + SL de Daño. Si fallan una tirada de Reflejos, quedan Cegados hasta el final de su próximo turno.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000017",
+    "name": "Senderos Crepusculares (Twilight Pathways)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "difficult",
+      "range": "short",
+      "target": "El lanzador o un objetivo; destino visible a largo alcance",
+      "duration": "instant",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>El objetivo se desvanece en las sombras de la Telaraña y reaparece instantáneamente en cualquier punto visible dentro de largo alcance, ignorando terreno difícil y ataques de oportunidad.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000018",
+    "name": "Velo de Lágrimas (Veil of Tears)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "self",
+      "target": "Lanzador y aliados a corto alcance",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Borra tu presencia y la de tus aliados cercanos de la percepción sensorial. Ningún enemigo puede declararlos objetivo de ataques a distancia ni cargar contra ustedes a menos que estén en contacto peana con peana (Engaged).</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000019",
+    "name": "Danza de la Telaraña (Webway Dance)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "phantasmancy",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "self",
+      "target": "Aliados con la palabra clave indicada dentro de un aura de alcance medio",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Todos los aliados con la palabra clave indicada dentro del aura obtienen Armadura Mística +3 contra todo tipo de daño y Ventaja en pruebas de Esquivar.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000020",
+    "name": "Mirada de Ynnead (Gaze of Ynnead)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "revenant",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "short",
+      "target": "Todos los enemigos en corto alcance; cono o aura",
+      "duration": "instant",
+      "damage": {"base": "5", "characteristic": "", "SL": true, "ignoreAP": true},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Inflige 5 + SL de Daño que ignora Armadura a todos los enemigos a corto alcance. Si al menos un enemigo muere por este poder, reduces tu Carga Disforme actual en 2 puntos.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000021",
+    "name": "Escudo de Ynnead (Shield of Ynnead)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "revenant",
+      "minorSpecialisation": "",
+      "rating": 4,
+      "difficulty": "challenging",
+      "range": "self",
+      "target": "Aliados dentro de un aura de corto alcance",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Crea una barrera espiritual que otorga +2 de Armadura a todos los aliados dentro del aura. Si un aliado muere dentro del aura, el bono aumenta a +4 durante el resto de la escena.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000022",
+    "name": "Gracia de los Ancestros (Ancestors' Grace)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "revenant",
+      "minorSpecialisation": "",
+      "rating": 3,
+      "difficulty": "routine",
+      "range": "medium",
+      "target": "Un aliado",
+      "duration": "special",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>El objetivo obtiene Ventaja en todas las tiradas de ataque o habilidad durante su próximo turno. Duración: 1 asalto.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000023",
+    "name": "Desatar Almas (Unbind Souls)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "revenant",
+      "minorSpecialisation": "",
+      "rating": 5,
+      "difficulty": "difficult",
+      "range": "medium",
+      "target": "Un enemigo",
+      "duration": "sustained",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Debilita el vínculo entre el cuerpo y el alma de un enemigo. Todos los ataques contra el objetivo obtienen Ventaja y causan Heridas Críticas con cualquier doble en la tirada de ataque, no solo con dobles exitosos.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  },
+  {
+    "_id": "aeldari000000024",
+    "name": "Palabra del Fénix (Word of the Phoenix)",
+    "type": "power",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "discipline": "revenant",
+      "minorSpecialisation": "",
+      "rating": 6,
+      "difficulty": "hard",
+      "range": "short",
+      "target": "Un aliado",
+      "duration": "instant",
+      "damage": {"base": "0", "characteristic": "", "SL": false, "ignoreAP": false},
+      "overt": false,
+      "opposed": {"self": false, "difficulty": "", "characteristic": "", "skill": {"specialisation": "", "key": ""}},
+      "xpOverride": null,
+      "notes": {
+        "player": "<p>Un aliado recupera 1d10 + Bonificador de Voluntad puntos de Heridas y elimina una condición física: Sangrando, Aturdido o Derribado. Si cayó incapacitado en el asalto actual, vuelve a ponerse en pie con 1 Herida restante.</p>",
+        "gm": ""
+      }
+    },
+    "effects": [],
+    "flags": {},
+    "folder": null,
+    "sort": 0,
+    "ownership": {"default": 0}
+  }
+]
