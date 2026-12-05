@@ -5,6 +5,66 @@
       "RunesOfFate": "Runas del Destino",
       "Phantasmancy": "Fantasmancia",
       "Revenant": "Revenant"
+    },
+    "Automation": {
+      "Conceal": {
+        "Name": "Ocultar: Desventaja a ataques a distancia",
+        "Label": "Ocultar"
+      },
+      "Reveal": {
+        "Name": "Revelar: Ventaja a los ataques",
+        "Label": "Revelar"
+      },
+      "Embolden": {
+        "Name": "Envalentonar",
+        "ClearConditions": "Eliminar Asustado y Acobardado",
+        "AdvantageTests": "Ventaja en Disciplina y Voluntad"
+      },
+      "Horrify": {
+        "Name": "Aterrorizar: Asustado (aplicar tras fallar Voluntad)",
+        "Label": "Aplicar Asustado"
+      },
+      "Enhance": {
+        "Name": "Potenciar",
+        "Label": "+1 SL en ataques cuerpo a cuerpo"
+      },
+      "Drain": {
+        "Name": "Drenar",
+        "Label": "-1 SL en ataques cuerpo a cuerpo"
+      },
+      "Protect": {
+        "Name": "Proteger",
+        "Label": "Armadura adicional por SL"
+      },
+      "Jinx": {
+        "Name": "Maldecir: reducir Armadura",
+        "Label": "Reducir Armadura hasta un mínimo de 0"
+      },
+      "Empower": {
+        "Name": "Vigorizar",
+        "Label": "+2 Daño cuerpo a cuerpo"
+      },
+      "Enervate": {
+        "Name": "Enervar",
+        "Label": "-2 Daño cuerpo a cuerpo (mínimo 1)"
+      },
+      "Guide": {
+        "Name": "Guía: Ventaja en ataques a distancia",
+        "Label": "Guía"
+      },
+      "Doom": {
+        "Name": "Fatalidad: Ventaja a los ataques",
+        "Label": "Fatalidad"
+      },
+      "Fortune": {
+        "Name": "Fortuna: reducir daño",
+        "Label": "Fortuna"
+      }
+    },
+    "Notifications": {
+      "AutomationAddFailed": "No se pudo automatizar el poder {name}. Revisa la consola.",
+      "SustainedEffectsCleanupFailed": "No se pudieron retirar todos los efectos psíquicos de {name}. Revisa la consola.",
+      "DeletedPowerCleanupFailed": "No se pudieron retirar todos los efectos de {name}. Revisa la consola."
     }
   }
 }

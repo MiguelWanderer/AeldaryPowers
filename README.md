@@ -8,6 +8,10 @@ Copy this folder into Foundry's `Data/modules` directory, restart Foundry, and e
 
 The module registers four additional discipline labels. The system's existing Power item and Power Test remain responsible for rolling and tracking Warp Charge.
 
+## Localization
+
+Discipline labels, automation effects, action labels, and error notifications follow Foundry's English or Spanish language setting. The imported Power names and descriptions in `data/aeldari-psychic-powers.import.json` are currently in Spanish.
+
 ## Import the Items into a Compendium
 
 Foundry VTT 11 and later use database folders for module compendia, so the import data is provided as JSON rather than a hand-built compendium database.

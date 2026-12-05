@@ -2,7 +2,7 @@
   "id": "malexp-foundryvtt",
   "title": "Aeldari Psychic Powers",
   "description": "Disciplines and an import file for original Aeldari psychic powers in Imperium Maledictum.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": 14,
     "verified": 14
@@ -12,6 +12,11 @@
     "scripts/power-automation.js"
   ],
   "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
     {
       "lang": "es",
       "name": "Español",

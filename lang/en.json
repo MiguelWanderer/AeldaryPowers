@@ -1,0 +1,70 @@
+{
+  "MALEXP": {
+    "Discipline": {
+      "RunesOfBattle": "Runes of Battle",
+      "RunesOfFate": "Runes of Fate",
+      "Phantasmancy": "Phantasmancy",
+      "Revenant": "Revenant"
+    },
+    "Automation": {
+      "Conceal": {
+        "Name": "Conceal: Disadvantage on ranged attacks",
+        "Label": "Conceal"
+      },
+      "Reveal": {
+        "Name": "Reveal: Advantage on attacks",
+        "Label": "Reveal"
+      },
+      "Embolden": {
+        "Name": "Embolden",
+        "ClearConditions": "Remove Frightened and Pinned",
+        "AdvantageTests": "Advantage on Discipline and Willpower tests"
+      },
+      "Horrify": {
+        "Name": "Horrify: Frightened (apply after a failed Willpower test)",
+        "Label": "Apply Frightened"
+      },
+      "Enhance": {
+        "Name": "Enhance",
+        "Label": "+1 SL on melee attacks"
+      },
+      "Drain": {
+        "Name": "Drain",
+        "Label": "-1 SL on melee attacks"
+      },
+      "Protect": {
+        "Name": "Protect",
+        "Label": "Additional Armour per SL"
+      },
+      "Jinx": {
+        "Name": "Jinx: Reduce Armour",
+        "Label": "Reduce Armour to a minimum of 0"
+      },
+      "Empower": {
+        "Name": "Empower",
+        "Label": "+2 melee damage"
+      },
+      "Enervate": {
+        "Name": "Enervate",
+        "Label": "-2 melee damage (minimum 1)"
+      },
+      "Guide": {
+        "Name": "Guide: Advantage on ranged attacks",
+        "Label": "Guide"
+      },
+      "Doom": {
+        "Name": "Doom: Advantage on attacks",
+        "Label": "Doom"
+      },
+      "Fortune": {
+        "Name": "Fortune: Reduce damage",
+        "Label": "Fortune"
+      }
+    },
+    "Notifications": {
+      "AutomationAddFailed": "Could not automate power {name}. Check the console.",
+      "SustainedEffectsCleanupFailed": "Could not remove all psychic effects for {name}. Check the console.",
+      "DeletedPowerCleanupFailed": "Could not remove all effects for {name}. Check the console."
+    }
+  }
+}

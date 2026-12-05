@@ -1,5 +1,5 @@
 const MODULE_ID = "malexp-foundryvtt";
-const AUTOMATION_VERSION = 1;
+const AUTOMATION_VERSION = 2;
 const ARMOUR_KEY = "system.combat.armourModifier";
 const WEAPON_SKILL_KEY = "system.characteristics.ws.modifier";
 
@@ -10,9 +10,9 @@ const POWER_DATA = {
         effects: [
             {
                 key: "conceal",
-                name: "Ocultar: Desventaja a ataques a distancia",
+                nameKey: "MALEXP.Automation.Conceal.Name",
                 scripts: [{
-                    label: "Ocultar",
+                    labelKey: "MALEXP.Automation.Conceal.Label",
                     trigger: "dialog",
                     script: "args.disCount = (args.disCount || 0) + 1;",
                     options: {
@@ -23,9 +23,9 @@ const POWER_DATA = {
             },
             {
                 key: "reveal",
-                name: "Revelar: Ventaja a los ataques",
+                nameKey: "MALEXP.Automation.Reveal.Name",
                 scripts: [{
-                    label: "Revelar",
+                    labelKey: "MALEXP.Automation.Reveal.Label",
                     trigger: "dialog",
                     script: "args.advCount = (args.advCount || 0) + 1;",
                     options: { targeter: true }
@@ -38,15 +38,15 @@ const POWER_DATA = {
         names: ["Envalentonar (Embolden)"],
         effects: [{
             key: "embolden",
-            name: "Envalentonar",
+            nameKey: "MALEXP.Automation.Embolden.Name",
             scripts: [
                 {
-                    label: "Eliminar Asustado y Acobardado",
+                    labelKey: "MALEXP.Automation.Embolden.ClearConditions",
                     trigger: "immediate",
                     script: 'await this.actor.removeCondition("frightened"); await this.actor.removeCondition("pinned");'
                 },
                 {
-                    label: "Ventaja en Disciplina y Voluntad",
+                    labelKey: "MALEXP.Automation.Embolden.AdvantageTests",
                     trigger: "dialog",
                     script: `
                         const skill = args.skill ?? args.skillItem?.system?.key;
@@ -64,10 +64,10 @@ const POWER_DATA = {
         names: ["Aterrorizar (Horrify)"],
         effects: [{
             key: "horrify",
-            name: "Aterrorizar: Asustado (aplicar tras fallar Voluntad)",
+            nameKey: "MALEXP.Automation.Horrify.Name",
             requiresSustain: false,
             scripts: [{
-                label: "Aplicar Asustado",
+                labelKey: "MALEXP.Automation.Horrify.Label",
                 trigger: "immediate",
                 script: 'await this.actor.addCondition("frightened");',
                 options: { deleteEffect: true }
@@ -80,10 +80,10 @@ const POWER_DATA = {
         effects: [
             {
                 key: "enhance",
-                name: "Potenciar",
+                nameKey: "MALEXP.Automation.Enhance.Name",
                 changes: [{ key: WEAPON_SKILL_KEY, mode: 2, value: 10 }],
                 scripts: [{
-                    label: "+1 SL en ataques cuerpo a cuerpo",
+                    labelKey: "MALEXP.Automation.Enhance.Label",
                     trigger: "preRollWeaponTest",
                     script: `
                         if (!args.item?.system?.isMelee) return;
@@ -93,10 +93,10 @@ const POWER_DATA = {
             },
             {
                 key: "drain",
-                name: "Drenar",
+                nameKey: "MALEXP.Automation.Drain.Name",
                 changes: [{ key: WEAPON_SKILL_KEY, mode: 2, value: -10 }],
                 scripts: [{
-                    label: "-1 SL en ataques cuerpo a cuerpo",
+                    labelKey: "MALEXP.Automation.Drain.Label",
                     trigger: "preRollWeaponTest",
                     script: `
                         if (!args.item?.system?.isMelee) return;
@@ -112,10 +112,10 @@ const POWER_DATA = {
         effects: [
             {
                 key: "protect",
-                name: "Proteger",
+                nameKey: "MALEXP.Automation.Protect.Name",
                 changes: [{ key: ARMOUR_KEY, mode: 2, value: 2 }],
                 scripts: [{
-                    label: "Armadura adicional por SL",
+                    labelKey: "MALEXP.Automation.Protect.Label",
                     trigger: "preTakeDamage",
                     script: `
                         const sl = Number(this.effect.system.sourceData?.test?.result?.SL) || 0;
@@ -128,9 +128,9 @@ const POWER_DATA = {
             },
             {
                 key: "jinx",
-                name: "Maldecir: reducir Armadura",
+                nameKey: "MALEXP.Automation.Jinx.Name",
                 scripts: [{
-                    label: "Reducir Armadura hasta un mínimo de 0",
+                    labelKey: "MALEXP.Automation.Jinx.Label",
                     trigger: "preTakeDamage",
                     script: `
                         const sl = Number(this.effect.system.sourceData?.test?.result?.SL) || 0;
@@ -151,9 +151,9 @@ const POWER_DATA = {
         effects: [
             {
                 key: "empower",
-                name: "Vigorizar",
+                nameKey: "MALEXP.Automation.Empower.Name",
                 scripts: [{
-                    label: "+2 Daño cuerpo a cuerpo",
+                    labelKey: "MALEXP.Automation.Empower.Label",
                     trigger: "computeDamageAttacker",
                     script: `
                         const item = args.item ?? args.test?.item ?? args.opposed?.attackerTest?.item;
@@ -165,9 +165,9 @@ const POWER_DATA = {
             },
             {
                 key: "enervate",
-                name: "Enervar",
+                nameKey: "MALEXP.Automation.Enervate.Name",
                 scripts: [{
-                    label: "-2 Daño cuerpo a cuerpo (mínimo 1)",
+                    labelKey: "MALEXP.Automation.Enervate.Label",
                     trigger: "computeDamageAttacker",
                     script: `
                         const item = args.item ?? args.test?.item ?? args.opposed?.attackerTest?.item;
@@ -185,9 +185,9 @@ const POWER_DATA = {
         names: ["Guía (Guide)"],
         effects: [{
             key: "guide",
-            name: "Guía: Ventaja en ataques a distancia",
+            nameKey: "MALEXP.Automation.Guide.Name",
             scripts: [{
-                label: "Guía",
+                labelKey: "MALEXP.Automation.Guide.Label",
                 trigger: "dialog",
                 script: "args.advCount = (args.advCount || 0) + 1;",
                 options: {
@@ -201,9 +201,9 @@ const POWER_DATA = {
         names: ["Fatalidad (Doom)"],
         effects: [{
             key: "doom",
-            name: "Fatalidad: Ventaja a los ataques",
+            nameKey: "MALEXP.Automation.Doom.Name",
             scripts: [{
-                label: "Fatalidad",
+                labelKey: "MALEXP.Automation.Doom.Label",
                 trigger: "dialog",
                 script: "args.advCount = (args.advCount || 0) + 1;",
                 options: { targeter: true }
@@ -215,9 +215,9 @@ const POWER_DATA = {
         names: ["Fortuna (Fortune)"],
         effects: [{
             key: "fortune",
-            name: "Fortuna: reducir daño",
+            nameKey: "MALEXP.Automation.Fortune.Name",
             scripts: [{
-                label: "Fortuna",
+                labelKey: "MALEXP.Automation.Fortune.Label",
                 trigger: "preTakeDamage",
                 script: `
                     const bonus = Math.max(0, Number(this.actor.system.characteristics.wil.bonus) || 0);
@@ -240,7 +240,7 @@ const POWER_KEY_BY_NAME = new Map(
 
 function makeEffectData(key, definition) {
     return {
-        name: definition.name,
+        name: game.i18n.localize(definition.nameKey),
         img: "icons/svg/aura.svg",
         transfer: false,
         changes: definition.changes || [],
@@ -252,7 +252,10 @@ function makeEffectData(key, definition) {
         },
         system: {
             transferData: { type: "target" },
-            scriptData: definition.scripts
+            scriptData: definition.scripts.map(({ labelKey, ...script }) => ({
+                ...script,
+                label: game.i18n.localize(labelKey)
+            }))
         }
     };
 }
@@ -279,7 +282,8 @@ async function ensurePowerAutomation(item) {
     if (!item.getFlag(MODULE_ID, "powerKey")) {
         await item.setFlag(MODULE_ID, "powerKey", powerKey);
     }
-    if (item.getFlag(MODULE_ID, "automationVersion") === AUTOMATION_VERSION) return;
+    if (item.getFlag(MODULE_ID, "automationVersion") === AUTOMATION_VERSION
+        && item.getFlag(MODULE_ID, "automationLanguage") === game.i18n.lang) return;
 
     const existing = item.effects.filter(effect => effect.getFlag(MODULE_ID, "automationEffect"));
     if (existing.length) {
@@ -291,6 +295,7 @@ async function ensurePowerAutomation(item) {
         await item.createEmbeddedDocuments("ActiveEffect", effects);
     }
     await item.setFlag(MODULE_ID, "automationVersion", AUTOMATION_VERSION);
+    await item.setFlag(MODULE_ID, "automationLanguage", game.i18n.lang);
 }
 
 function allWorldActors() {
@@ -340,7 +345,7 @@ Hooks.once("ready", async () => {
     Hooks.on("createItem", (item) => {
         ensurePowerAutomation(item).catch(error => {
             console.error(`${MODULE_ID}: failed to add automation to ${item.name}`, error);
-            ui.notifications.error(`No se pudo automatizar el poder ${item.name}. Revisa la consola.`);
+            ui.notifications.error(game.i18n.format("MALEXP.Notifications.AutomationAddFailed", { name: item.name }));
         });
     });
 
@@ -348,7 +353,7 @@ Hooks.once("ready", async () => {
         if (!sustainingListChanged(changes)) return;
         removePowerEffects(actor).catch(error => {
             console.error(`${MODULE_ID}: failed to reconcile sustained powers for ${actor.name}`, error);
-            ui.notifications.error(`No se pudieron retirar todos los efectos psíquicos de ${actor.name}. Revisa la consola.`);
+            ui.notifications.error(game.i18n.format("MALEXP.Notifications.SustainedEffectsCleanupFailed", { name: actor.name }));
         });
     });
 
@@ -356,7 +361,7 @@ Hooks.once("ready", async () => {
         if (item.type !== "power" || item.parent?.documentName !== "Actor") return;
         removePowerEffects(item.parent, item.uuid).catch(error => {
             console.error(`${MODULE_ID}: failed to remove effects from deleted power ${item.name}`, error);
-            ui.notifications.error(`No se pudieron retirar todos los efectos de ${item.name}. Revisa la consola.`);
+            ui.notifications.error(game.i18n.format("MALEXP.Notifications.DeletedPowerCleanupFailed", { name: item.name }));
         });
     });
 
@@ -371,7 +376,7 @@ Hooks.once("ready", async () => {
                 await ensurePowerAutomation(item);
             } catch (error) {
                 console.error(`${MODULE_ID}: failed to add automation to ${item.name}`, error);
-                ui.notifications.error(`No se pudo automatizar el poder ${item.name}. Revisa la consola.`);
+                ui.notifications.error(game.i18n.format("MALEXP.Notifications.AutomationAddFailed", { name: item.name }));
             }
         }
         try {
