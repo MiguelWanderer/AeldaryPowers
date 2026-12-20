@@ -1,0 +1,40 @@
+name: Publish Foundry module
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate release version
+        run: |
+          module_version="$(node -p "JSON.parse(require('node:fs').readFileSync('module.json', 'utf8')).version")"
+          tag_version="${GITHUB_REF_NAME#v}"
+          if [[ "$module_version" != "$tag_version" ]]; then
+            echo "Tag version $tag_version does not match module.json version $module_version" >&2
+            exit 1
+          fi
+      - name: Build compendia
+        run: |
+          npm ci
+          npm run build:packs
+      - name: Create module archive
+        run: |
+          mkdir -p dist/module
+          cp module.json README.md dist/module/
+          cp -R lang packs scripts dist/module/
+          (cd dist/module && zip -r ../module.zip .)
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/module.zip --title "Aeldari Powers $GITHUB_REF_NAME" --generate-notes

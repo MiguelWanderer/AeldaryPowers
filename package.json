@@ -1,0 +1,11 @@
+{
+  "name": "aeldari-powers-foundry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:packs": "node scripts/build-packs.js"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "0.0.6"
+  }
+}

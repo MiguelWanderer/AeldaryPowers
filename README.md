@@ -4,7 +4,15 @@ This module targets Foundry VTT 14 and the Imperium Maledictum system.
 
 ## Install
 
-Copy this folder into Foundry's `Data/modules` directory, restart Foundry, and enable **Aeldari Powers and Character Options** in a world using Imperium Maledictum.
+In Foundry's **Install Module** dialog, install from this manifest URL:
+
+`https://raw.githubusercontent.com/MiguelWanderer/AeldaryPowers/main/module.json`
+
+Alternatively, copy this folder into Foundry's `Data/modules` directory. Restart Foundry, then enable **Aeldari Powers and Character Options** in a world using Imperium Maledictum. Installing from the manifest lets Foundry check for releases and offer updates.
+
+## Publishing updates
+
+After changing the module, set the version in `module.json`, commit and push the changes, then push a matching version tag (for example, `v0.6.0`). The GitHub Actions release workflow rebuilds the compendia and publishes `module.zip`. Foundry can offer that release as an update to installations using the manifest URL; it does not sync unreleased commits.
 
 The module registers four additional discipline labels and provides Aeldari character options. The system's existing Power item and Power Test remain responsible for rolling and tracking Warp Charge.
 
@@ -12,21 +20,19 @@ The module registers four additional discipline labels and provides Aeldari char
 
 Discipline labels, automation effects, action labels, and error notifications follow Foundry's English or Spanish language setting. The imported Power names and descriptions in `data/aeldari-psychic-powers.import.json` are currently in Spanish.
 
-## Import the Items into a Compendium
+## Compendia
 
-Foundry VTT 11 and later use database folders for module compendia, so the import data is provided as JSON rather than a hand-built compendium database.
+The module includes three ready-to-use Item compendia: **Aeldari Psychic Powers** (24 Power Items), **Aeldari Character Options** (44 Items), and **Aeldari Equipment** (52 native Items: 29 weapons, seven armour pieces, one force field, 13 equipment items, and two ammunition types). The equipment pack is grouped into Weapons, Armour, Equipment, and Ammunition. The four Origin Items grant their starter kit when applied; role-specific equipment choices remain manual. The module also includes the **Aeldari Path Mechanics** Journal compendium, with a general rules guide and one entry for each of the ten Paths. Power ratings above 4 are reduced to 4, except Guide and Executioner, which are rated 2. Enable the module in a world and open the Compendium Packs sidebar; no Module Maker or JSON import is required. Drag an Item to the relevant sidebar or use its **Import Entry** action to add a copy to the world.
 
-1. Use Foundry's Module Maker to create an Item compendium for this module, or open its existing Item compendium, and unlock it for editing.
-2. Right-click the compendium and choose **Import Data**.
-3. Select `data/aeldari-psychic-powers.import.json`.
+The equipment profiles are original homebrew starting values and need playtesting. Ranged weapons start with a loaded magazine; add compatible ammunition to an Actor and select it on the weapon to enable reloading. The portable deflector uses Imperium Maledictum's native force-field reduction and overload behavior. Other situational bonuses and consumable effects are documented on the Items and must be applied manually where the system has no matching automation.
 
-Foundry 14 stores module compendia as database folders; the pack itself must be created in Foundry, which then updates the module manifest. The JSON contains 24 Power Items. `hard` is the system's difficulty key for -20, and `special` marks durations expressed in the notes.
+The JSON files in `data/` are the editable source data used to build the packs. If you change them, run `npm install` once and then `npm run build:packs` to regenerate the bundled Foundry VTT 14 compendia. The pack build uses the official Foundry VTT CLI.
 
 ## Import Aeldari Character Options
 
-The character options are provided as `data/aeldari-character-options.import.json`. Create or unlock an Item compendium with Module Maker, then use **Import Data** on the compendium and select this file. It contains four native Origin Items, 21 Faction Items, eight native Role Items, and 11 Talent records.
+The character options source data is `data/aeldari-character-options.import.json`. It contains four native Origin Items, 21 Faction Items, eight native Role Items, and 11 Talent records.
 
-Origins, Factions, and Roles use Imperium Maledictum's built-in Item types and can be selected in its character creator. Faction tables are not linked to Origins yet, so choose a Faction manually. Role Items configure three skill advances and two specialisation choices; suggested talents are listed in each Role's notes and must be selected manually. Equipment choices are not embedded yet. The Exodite Origin and Faction packages are explicitly provisional and need playtesting.
+Origins, Factions, and Roles use Imperium Maledictum's built-in Item types and can be selected in its character creator. Faction tables are not linked to Origins yet, so choose a Faction manually. Role Items configure three skill advances and two specialisation choices; suggested talents and role-specific equipment are selected manually. Applying an Origin adds its starter equipment from the Aeldari Equipment compendium. The Exodite Origin and Faction packages are explicitly provisional and need playtesting.
 
 Imperium Maledictum has no native Path Item type, so each Path is represented by a zero-cost Talent record. A character starts on one Path and completes it after spending 1,000 XP on its listed Characteristics, Skills, and Specialisations. Switching Paths costs 100 XP; the number of completed Paths is limited by (Fellowship Bonus + Intelligence Bonus) / 2. Spending another 1,000 XP after completion makes the character Lost on that Path; this is permanent, and a completed Path cannot be revisited. Track XP and these states manually. The source draft does not define whether Exodites use these Paths, so that remains a GM decision. The free **Fisiología Aeldari** Talent records the common +5 Agility and Fast speed, which must also be applied manually. Characteristic and skill keys in the import file follow the system's current data model.
 

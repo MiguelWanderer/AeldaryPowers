@@ -2,7 +2,10 @@
   "id": "malexp-foundryvtt",
   "title": "Aeldari Powers and Character Options",
   "description": "Aeldari psychic powers, origins, factions, roles, and paths for Imperium Maledictum.",
-  "version": "0.5.0",
+  "url": "https://github.com/MiguelWanderer/AeldaryPowers",
+  "manifest": "https://raw.githubusercontent.com/MiguelWanderer/AeldaryPowers/main/module.json",
+  "download": "https://github.com/MiguelWanderer/AeldaryPowers/releases/latest/download/module.zip",
+  "version": "0.6.0",
   "compatibility": {
     "minimum": 14,
     "verified": 14
@@ -23,7 +26,36 @@
       "path": "lang/es.json"
     }
   ],
-  "packs": [],
+  "packs": [
+    {
+      "name": "aeldari-psychic-powers",
+      "label": "Aeldari Psychic Powers",
+      "path": "./packs/aeldari-psychic-powers",
+      "type": "Item",
+      "system": "impmal"
+    },
+    {
+      "name": "aeldari-character-options",
+      "label": "Aeldari Character Options",
+      "path": "./packs/aeldari-character-options",
+      "type": "Item",
+      "system": "impmal"
+    },
+    {
+      "name": "aeldari-path-mechanics",
+      "label": "Aeldari Path Mechanics",
+      "path": "./packs/aeldari-path-mechanics",
+      "type": "JournalEntry",
+      "system": "impmal"
+    },
+    {
+      "name": "aeldari-equipment",
+      "label": "Aeldari Equipment",
+      "path": "./packs/aeldari-equipment",
+      "type": "Item",
+      "system": "impmal"
+    }
+  ],
   "relationships": {
     "systems": [
       {

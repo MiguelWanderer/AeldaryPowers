@@ -1,0 +1,244 @@
+[
+  {
+    "_id": "aeldarijournal01",
+    "name": "Reglas generales de las Sendas",
+    "folder": "aeldarifolder201",
+    "pages": [
+      {
+        "_id": "aeldaripage00001",
+        "name": "Reglas generales",
+        "type": "text",
+        "text": {
+          "content": "<h1>Reglas generales de las Sendas</h1><p>Estas reglas describen cómo elegir, avanzar y registrar una Senda. El sistema no tiene un tipo de objeto propio para Sendas: cada una se representa con un Talento de coste 0 PX. El Talento sirve como referencia y no automatiza el gasto ni el progreso.</p><h2>Elegir y completar una Senda</h2><p>El personaje comienza en una Senda. Para completarla, gasta un total de 1.000 PX en las Características, Habilidades y Especializaciones asociadas a esa Senda.</p><h2>Cambiar de Senda</h2><p>Cambiar a otra Senda cuesta 100 PX. El número máximo de Sendas completadas es igual a (Bono de Empatía + Bono de Inteligencia) / 2.</p><h2>Quedar Perdido en una Senda</h2><p>Después de completar una Senda, gastar otros 1.000 PX en ella hace que el personaje quede Perdido en esa Senda. Este estado es permanente. Una Senda completada no se puede volver a elegir.</p><h2>Registro y decisión del DJ</h2><p>El jugador o el DJ debe llevar manualmente el gasto de PX, la Senda actual, las Sendas completadas y el estado Perdido. Las reglas existentes no especifican si los Exoditas siguen estas Sendas; el DJ decide cómo aplicarlas a esos personajes.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal02",
+    "name": "Senda: Despertar",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00002",
+        "name": "Senda: Despertar",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Despertar</h1><p><strong>Enfoque:</strong> Disciplina del entorno y alerta.</p><p><strong>Características afines:</strong> Percepción y Agilidad.</p><p><strong>Habilidades:</strong> Atención y Reflejos.</p><p><strong>Especializaciones:</strong> Intuición (Entorno) y Lógica (Investigación).</p><h2>Al completar la Senda</h2><p>Reduce en un grado la dificultad de las pruebas de Atención, hasta Rutina.</p><h2>Perdido en la Senda</h2><p>Obtienes Ventaja en las pruebas de Atención.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal03",
+    "name": "Senda: Artesano",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00003",
+        "name": "Senda: Artesano",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Artesano</h1><p><strong>Enfoque:</strong> Creación y mantenimiento de obras y artefactos.</p><p><strong>Características afines:</strong> Inteligencia y Empatía.</p><p><strong>Habilidades:</strong> Rapport y Tecnología.</p><p><strong>Especializaciones:</strong> Cualquier especialización de Arte.</p><h2>Al completar la Senda</h2><p>Obtienes +1 SL al crear, reparar o elaborar obras.</p><h2>Perdido en la Senda</h2><p>Al completar una elaboración, añades una mejora de calidad gratuita.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal04",
+    "name": "Senda: Mando",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00004",
+        "name": "Senda: Mando",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Mando</h1><p><strong>Enfoque:</strong> Liderazgo y servicio al grupo.</p><p><strong>Características afines:</strong> Percepción y Empatía.</p><p><strong>Habilidades:</strong> Presencia y Rapport.</p><p><strong>Especializaciones:</strong> Disciplina (Miedo) y Saber (Aeldari).</p><h2>Al completar la Senda</h2><p>Obtienes +1 SL al dirigir aliados o dar discursos.</p><h2>Perdido en la Senda</h2><p>Los aliados a alcance inmediato obtienen +1 SL a sus pruebas.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal05",
+    "name": "Senda: Soñador",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00005",
+        "name": "Senda: Soñador",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Soñador</h1><p><strong>Enfoque:</strong> Meditación, control emocional e intuición.</p><p><strong>Características afines:</strong> Percepción y Voluntad.</p><p><strong>Habilidades:</strong> Disciplina e Intuición.</p><p><strong>Especializaciones:</strong> Atención (Psíquica o Sentidos) y Fortaleza (Resistencia).</p><h2>Al completar la Senda</h2><p>Cuando gastas un punto de Destino para repetir una prueba, obtienes Ventaja.</p><h2>Perdido en la Senda</h2><p>Obtienes Ventaja en las pruebas de Disciplina.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal06",
+    "name": "Senda: Luto",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00006",
+        "name": "Senda: Luto",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Luto</h1><p><strong>Enfoque:</strong> Resiliencia frente a la pérdida y al trauma.</p><p><strong>Características afines:</strong> Resistencia e Inteligencia.</p><p><strong>Habilidades:</strong> Fortaleza y Lógica.</p><p><strong>Especializaciones:</strong> Medicae (Aeldari) y Presencia (Intimidación).</p><h2>Al completar la Senda</h2><p>Reduce en 1 el resultado de Herida Crítica que recibes.</p><h2>Perdido en la Senda</h2><p>Al calcular Heridas Críticas contra ti, tira dos veces y conserva el resultado menor.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal07",
+    "name": "Senda: Navegante",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00007",
+        "name": "Senda: Navegante",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Navegante</h1><p><strong>Enfoque:</strong> Viaje, pilotaje y rutas de la Telaraña.</p><p><strong>Características afines:</strong> Percepción y Agilidad.</p><p><strong>Habilidades:</strong> Navegación y Pilotaje.</p><p><strong>Especializaciones:</strong> Saber (Planeta o Sector) y Tecnología (Ingeniería).</p><h2>Al completar la Senda</h2><p>Obtienes +1 a las pruebas de Navegación.</p><h2>Perdido en la Senda</h2><p>Una prueba Difícil de Navegación (Telaraña) te permite percibir una entrada o salida cercana.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal08",
+    "name": "Senda: Exiliado",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00008",
+        "name": "Senda: Exiliado",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Exiliado</h1><p><strong>Enfoque:</strong> Autonomía, exploración y vida fuera de la comunidad.</p><p><strong>Características afines:</strong> Resistencia y Agilidad.</p><p><strong>Habilidades:</strong> Atletismo y Sigilo.</p><p><strong>Especializaciones:</strong> Intuición (Humanos) y Navegación (Superficie).</p><h2>Al completar la Senda</h2><p>Una vez por sesión, conservas +1 SL para aplicarlo a una prueba.</p><h2>Perdido en la Senda</h2><p>Obtienes un punto de Destino que puedes gastar al inicio de cada sesión.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal09",
+    "name": "Senda: Servicio",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00009",
+        "name": "Senda: Servicio",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Servicio</h1><p><strong>Enfoque:</strong> Cuidado, apoyo y conocimiento de las necesidades ajenas.</p><p><strong>Características afines:</strong> Percepción y Empatía.</p><p><strong>Habilidades:</strong> Medicae y Lingüística.</p><p><strong>Especializaciones:</strong> Intuición (Aeldari) y Rapport (Interrogación).</p><h2>Al completar la Senda</h2><p>Los aliados a quienes ayudas obtienen +1 SL adicional.</p><h2>Perdido en la Senda</h2><p>Obtienes Ventaja en las pruebas de Intuición contra Aeldari.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal10",
+    "name": "Senda: Vidente",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00010",
+        "name": "Senda: Vidente",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Vidente</h1><p><strong>Enfoque:</strong> Profecía, runas y manipulación psíquica.</p><p><strong>Características afines:</strong> Inteligencia y Voluntad.</p><p><strong>Habilidades:</strong> Saber y Maestría Psíquica.</p><p><strong>Especializaciones:</strong> Lingüística (Runas) y Disciplina (Psíquica).</p><h2>Al completar la Senda</h2><p>Las armas de fuerza Aeldari indicadas duplican el daño de Cargas Disformes.</p><h2>Perdido en la Senda</h2><p>Una vez por asalto, repites gratis una prueba para manifestar un poder.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  },
+  {
+    "_id": "aeldarijournal11",
+    "name": "Senda: Guerrero",
+    "folder": "aeldarifolder202",
+    "pages": [
+      {
+        "_id": "aeldaripage00011",
+        "name": "Senda: Guerrero",
+        "type": "text",
+        "text": {
+          "content": "<h1>Senda: Guerrero</h1><p><strong>Enfoque:</strong> Disciplina marcial y riesgo de quedar consumido por el camino bélico.</p><p><strong>Características afines:</strong> Habilidad de Armas y Habilidad de Proyectiles.</p><p><strong>Habilidades:</strong> Combate cuerpo a cuerpo y Combate a distancia.</p><p><strong>Especializaciones:</strong> Disciplina (Miedo) y Reflejos (Esquivar).</p><h2>Al completar la Senda</h2><p>Obtienes +1 SL en ataques contra enemigos del Caos.</p><h2>Perdido en la Senda</h2><p>Accedes a las capacidades completas de la armadura de Exarca.</p>",
+          "format": 1
+        },
+        "sort": 0
+      }
+    ],
+    "sort": 0,
+    "ownership": {
+      "default": 0
+    },
+    "flags": {}
+  }
+]

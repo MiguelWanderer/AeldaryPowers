@@ -1,0 +1,871 @@
+[
+  {
+    "_id": "aeldariitem501",
+    "name": "Cuchilla de hilo cristalino",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Arma de combate cercano de diseño Aeldari. Perfil homebrew inicial: daño base 4 + Bono de Fuerza, una mano. Revisar balance con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 80,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "damage": {
+        "base": "4",
+        "characteristic": "str",
+        "SL": true,
+        "ignoreAP": false
+      },
+      "traits": {
+        "list": []
+      },
+      "ammo": {
+        "uuid": "",
+        "id": "",
+        "name": ""
+      },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "oneHanded",
+      "skillOverride": {
+        "value": "",
+        "spec": ""
+      },
+      "range": "",
+      "rangeModifier": {
+        "value": 0,
+        "override": ""
+      },
+      "mag": {
+        "value": 1,
+        "current": 0
+      },
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem502",
+    "name": "Lanza de resonancia",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Arma de asta para mantener la distancia en combate. Perfil homebrew inicial: daño base 5 + Bono de Fuerza, dos manos. Revisar balance con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 2
+      },
+      "cost": 120,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "damage": {
+        "base": "5",
+        "characteristic": "str",
+        "SL": true,
+        "ignoreAP": false
+      },
+      "traits": {
+        "list": []
+      },
+      "ammo": {
+        "uuid": "",
+        "id": "",
+        "name": ""
+      },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "twoHanded",
+      "skillOverride": {
+        "value": "",
+        "spec": ""
+      },
+      "range": "",
+      "rangeModifier": {
+        "value": 0,
+        "override": ""
+      },
+      "mag": {
+        "value": 1,
+        "current": 0
+      },
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem503",
+    "name": "Guanteletes de pulsos",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Guanteletes de impacto para combate a corta distancia. Perfil homebrew inicial: daño base 3 + Bono de Fuerza. Revisar balance con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 60,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "damage": {
+        "base": "3",
+        "characteristic": "str",
+        "SL": true,
+        "ignoreAP": false
+      },
+      "traits": {
+        "list": []
+      },
+      "ammo": {
+        "uuid": "",
+        "id": "",
+        "name": ""
+      },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "brawling",
+      "skillOverride": {
+        "value": "",
+        "spec": ""
+      },
+      "range": "",
+      "rangeModifier": {
+        "value": 0,
+        "override": ""
+      },
+      "mag": {
+        "value": 1,
+        "current": 0
+      },
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem504",
+    "name": "Carabina de filamento",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Arma ligera de alcance medio. Perfil homebrew inicial: daño base 4, alcance Largo, cargador de 12. Empieza cargada; añade munición compatible al actor y selecciónala en el arma para recargar.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 2
+      },
+      "cost": 150,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "damage": {
+        "base": "4",
+        "characteristic": "",
+        "SL": true,
+        "ignoreAP": false
+      },
+      "traits": {
+        "list": []
+      },
+      "ammo": {
+        "uuid": "",
+        "id": "",
+        "name": ""
+      },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": {
+        "value": "",
+        "spec": ""
+      },
+      "range": "long",
+      "rangeModifier": {
+        "value": 0,
+        "override": ""
+      },
+      "mag": {
+        "value": 12,
+        "current": 12
+      },
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem505",
+    "name": "Pistola de aguja",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Arma compacta para distancias cortas. Perfil homebrew inicial: daño base 3, alcance Medio, cargador de 8. Empieza cargada; añade munición compatible al actor y selecciónala en el arma para recargar.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 90,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "damage": {
+        "base": "3",
+        "characteristic": "",
+        "SL": true,
+        "ignoreAP": false
+      },
+      "traits": {
+        "list": []
+      },
+      "ammo": {
+        "uuid": "",
+        "id": "",
+        "name": ""
+      },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "pistol",
+      "skillOverride": {
+        "value": "",
+        "spec": ""
+      },
+      "range": "medium",
+      "rangeModifier": {
+        "value": 0,
+        "override": ""
+      },
+      "mag": {
+        "value": 8,
+        "current": 8
+      },
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem801",
+    "name": "Celdas de filamento",
+    "type": "ammo",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Munición para armas de filamento. Añade el objeto al actor y asígnalo a un arma compatible para controlar las recargas.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 0
+      },
+      "cost": 2,
+      "quantity": 24,
+      "availability": "scarce",
+      "custom": false,
+      "priceMultiplier": 1,
+      "addedTraits": {
+        "list": []
+      },
+      "removedTraits": {
+        "list": []
+      },
+      "usedWith": "Armas de filamento",
+      "damage": 0
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem802",
+    "name": "Dardos de aguja",
+    "type": "ammo",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Munición para armas de aguja. Añade el objeto al actor y asígnalo a un arma compatible para controlar las recargas.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 0
+      },
+      "cost": 1,
+      "quantity": 24,
+      "availability": "scarce",
+      "custom": false,
+      "priceMultiplier": 1,
+      "addedTraits": {
+        "list": []
+      },
+      "removedTraits": {
+        "list": []
+      },
+      "usedWith": "Armas de aguja",
+      "damage": 0
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem601",
+    "name": "Vestidura de malla",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Protección ligera y flexible. Perfil homebrew inicial: 2 puntos de armadura en todas las localizaciones. Revisar balance con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 180,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "category": "mesh",
+      "armour": 2,
+      "locations": {
+        "label": "all",
+        "list": [
+          "rightLeg",
+          "leftLeg",
+          "rightArm",
+          "leftArm",
+          "body",
+          "head"
+        ]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem602",
+    "name": "Placas de movilidad",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Placas segmentadas para combatientes. Perfil homebrew inicial: 4 puntos de armadura en torso y brazos. Revisar balance con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 3
+      },
+      "cost": 420,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "category": "carapace",
+      "armour": 4,
+      "locations": {
+        "label": "body, arms",
+        "list": [
+          "rightArm",
+          "leftArm",
+          "body"
+        ]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem603",
+    "name": "Manto de dispersión",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Manto protector que cubre el torso. Perfil homebrew inicial: 3 puntos de armadura en el cuerpo. No automatiza ocultación ni sigilo.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 260,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "category": "mesh",
+      "armour": 3,
+      "locations": {
+        "label": "body",
+        "list": [
+          "body"
+        ]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": {
+        "list": []
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem701",
+    "name": "Kit de abordaje corsario",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Herramientas compactas para asegurar pasos, marcar rutas y trabajar en entornos de vacío. Sin bonificadores automáticos.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 25,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem702",
+    "name": "Foco de orientación",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Dispositivo personal para registrar señales, rutas y referencias de navegación. Sin bonificadores automáticos.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 0
+      },
+      "cost": 40,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem703",
+    "name": "Kit de infiltración",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Herramientas de ocultación y acceso para operaciones discretas. No concede bonificadores ni automatiza pruebas.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 45,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem704",
+    "name": "Kit de rastreo",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Equipo de campo para registrar huellas, señales y cambios en el terreno. Sin bonificadores automáticos.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 30,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem705",
+    "name": "Herramientas de artesanía",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Instrumentos para reparar y elaborar objetos pequeños. El DJ determina si son apropiados para una tarea; no añaden SL automáticamente.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 35,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem706",
+    "name": "Kit de primeros auxilios",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Material básico para atender heridas fuera del combate. No cura ni consume usos automáticamente; aplica las reglas del sistema.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 30,
+      "quantity": 1,
+      "availability": "common",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": 0,
+        "max": 3,
+        "enabled": true
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem707",
+    "name": "Comunicador de campo",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Permite coordinarse con aliados dentro del alcance que determine el DJ. No garantiza señal en zonas bloqueadas o interferidas.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 0
+      },
+      "cost": 20,
+      "quantity": 1,
+      "availability": "common",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariitem708",
+    "name": "Lector de ecos",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Instrumento de análisis para registrar patrones y señales ambientales. El DJ decide qué información puede revelar; no concede ventajas automáticas.</p>",
+        "gm": ""
+      },
+      "encumbrance": {
+        "value": 1
+      },
+      "cost": 55,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": {
+        "value": false,
+        "force": false
+      },
+      "traits": {
+        "list": []
+      },
+      "uses": {
+        "value": null,
+        "max": null,
+        "enabled": false
+      },
+      "test": {
+        "self": false,
+        "difficulty": "",
+        "characteristic": "",
+        "skill": {
+          "specialisation": "",
+          "key": ""
+        }
+      },
+      "slots": {
+        "value": 0,
+        "list": []
+      }
+    },
+    "effects": [],
+    "flags": {}
+  }
+]

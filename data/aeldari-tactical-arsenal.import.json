@@ -1,0 +1,1027 @@
+[
+  {
+    "_id": "aeldariarsenal001",
+    "name": "Lanza de Haz Concentrado",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 7, alcance Muy largo, cargador de 2. Salvo Pesada; Penetrante 3 y Pesada 2. Los modificadores contra vehículos y la interacción con cobertura requieren adjudicación del DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 4 },
+      "cost": 900,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "7", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "3" }, { "key": "heavy", "value": "2" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "melta",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "extreme",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 2, "current": 2 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal002",
+    "name": "Carabina de Pulso Rápido",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 4, alcance Medio, cargador de 20. Salvo Ráfaga corta; Asalto y Cadencia (Ráfaga 2). Penetrante 1 representa Pen. Baja-Media. La supresión se resuelve manualmente con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 300,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "rapidFire", "value": "2" }, { "key": "penetrating", "value": "1" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "medium",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 20, "current": 20 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal003",
+    "name": "Rifle de Precisión de Alcance",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 5, alcance Largo, cargador de 6. Salvo Tiro único; Penetrante 1 (Pen. Media) y Fiable. El DJ puede conceder +10 al apuntar; Precisión, localizaciones y críticos especiales se resuelven manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 500,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "5", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "1" }, { "key": "reliable" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "long",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 6, "current": 6 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal004",
+    "name": "Lanzador de Discos Monofilamento",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 4, alcance Medio, cargador de 8. Salvo Ráfaga; Pen. Baja y Desgarro 2. Dispersión y el sangrado u otras consecuencias de heridas críticas se aplican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 420,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "rend", "value": "2" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "medium",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 8, "current": 8 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal005",
+    "name": "Proyector de Campo Disruptor",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 3, alcance Medio, cargador de 6. Salvo Tiro/Área; Penetrante 1 contra campos. Campo y Sobrecarga, y el bono de +3 contra escudos, drones y cibernética, requieren adjudicación manual.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 650,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "1" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "engineering",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "medium",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 6, "current": 6 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal006",
+    "name": "Cañón Térmico de Asalto",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 6, alcance Corto, cargador de 2. Salvo Tiro único; Fusión/Cercanía y Penetrante 4 (Pen. Extrema). El efecto de Cercanía y la interacción con cobertura se adjudican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 3 },
+      "cost": 700,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "6", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "4" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "melta",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "short",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 2, "current": 2 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal007",
+    "name": "Lanzador de Fragmentos Tóxicos",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 3, alcance Medio, cargador de 8. Salvo Ráfaga; Pen. Baja y Toxina. En un impacto, el objetivo supera una prueba de Resistencia Difícil o queda Envenenado hasta el final de su siguiente turno. La condición se aplica manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 480,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "inflict", "value": "Envenenado" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "medium",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 8, "current": 8 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal008",
+    "name": "Hoja Energizada Ligera",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 4 + Bono de Fuerza, una mano y Penetrante 1. El rasgo Defensiva concede la ventaja defensiva nativa contra ataques cuerpo a cuerpo.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 300,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "defensive" }, { "key": "penetrating", "value": "1" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "power",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal009",
+    "name": "Guantelete de Choque Neural",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 3 + Bono de Fuerza. En un impacto, el objetivo supera una prueba de Resistencia Desafiante o queda Aturdido hasta el final de su siguiente turno. Aplicación manual.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 350,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "inflict", "value": "Aturdido" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "shock",
+      "spec": "brawling",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal010",
+    "name": "Alabarda de Combate",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 5 + Bono de Fuerza, dos manos y Alcance 1. El DJ puede considerar el alcance extendido en espacios estrechos.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 220,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "5", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "reach", "value": "1" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "twoHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal011",
+    "name": "Filo Arcano Resonante",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 5 + Bono de Fuerza, una mano y Penetrante 2. No ignora por completo la armadura; efectos arcanos adicionales quedan a criterio del DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 600,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "5", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "power",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal012",
+    "name": "Malla Sintética Ligera",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: 2 puntos de armadura en todas las localizaciones y encumbrance mínimo. El DJ puede conceder +10 a Sigilo cuando el entorno permita camuflarse; no es automático.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 160,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [{ "key": "lightweight" }] },
+      "category": "mesh",
+      "armour": 2,
+      "locations": {
+        "label": "all",
+        "list": ["rightLeg", "leftLeg", "rightArm", "leftArm", "body", "head"]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal013",
+    "name": "Coraza de Aspecto",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: 4 puntos de armadura en todas las localizaciones, encumbrance 2.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 480,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "category": "carapace",
+      "armour": 4,
+      "locations": {
+        "label": "all",
+        "list": ["rightLeg", "leftLeg", "rightArm", "leftArm", "body", "head"]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal014",
+    "name": "Coraza de Veterano",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: 5 puntos de armadura en todas las localizaciones, encumbrance 4. El rasgo Ruidosa impone la desventaja de Sigilo nativa al llevarla equipada.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 4 },
+      "cost": 700,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [{ "key": "loud" }] },
+      "category": "carapace",
+      "armour": 5,
+      "locations": {
+        "label": "all",
+        "list": ["rightLeg", "leftLeg", "rightArm", "leftArm", "body", "head"]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal015",
+    "name": "Traje Holo-Reactivo",
+    "type": "protection",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: 1 punto de armadura en todas las localizaciones. Mientras el portador se mueva, el DJ puede conceder +10 a Sigilo y +1 a Defensa; ambos bonos se aplican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 650,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [{ "key": "subtle" }] },
+      "category": "mesh",
+      "armour": 1,
+      "locations": {
+        "label": "all",
+        "list": ["rightLeg", "leftLeg", "rightArm", "leftArm", "body", "head"]
+      },
+      "damage": {},
+      "destroyed": {},
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal016",
+    "name": "Campo Deflector Portátil",
+    "type": "forceField",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: Protección 1d5+2; sobrecarga 8. Usa la reducción de daño y el colapso nativos del sistema cuando el daño alcanza la sobrecarga.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 800,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "protection": "1d5+2",
+      "overload": { "value": 8, "collapsed": false }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal017",
+    "name": "Estimulante de Reflejos",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Una dosis: concede una acción adicional de movimiento o una reacción hasta el final del turno. Después, el usuario queda Fatigado hasta el final de la escena. El efecto se resuelve manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 60,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "uses": { "value": 1, "max": 1, "enabled": true },
+      "test": { "self": false, "difficulty": "", "characteristic": "", "skill": { "specialisation": "", "key": "" } },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal018",
+    "name": "Suero de Adrenalina Táctica",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Una dosis: el usuario elige +10 a Iniciativa o +10 a su primer ataque de Carga durante la escena. Después queda Fatigado hasta el final de la escena. Aplicación manual.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 45,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "uses": { "value": 1, "max": 1, "enabled": true },
+      "test": { "self": false, "difficulty": "", "characteristic": "", "skill": { "specialisation": "", "key": "" } },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal019",
+    "name": "Tónico de Aguante",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Una dosis: +10 a pruebas de Resistencia contra toxinas y desgaste durante una escena. El bono y su duración se registran manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 35,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "uses": { "value": 1, "max": 1, "enabled": true },
+      "test": { "self": false, "difficulty": "", "characteristic": "", "skill": { "specialisation": "", "key": "" } },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal020",
+    "name": "Capa Camaleónica",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Con el usuario inmóvil y con cobertura o iluminación tenue, concede +10 a pruebas de Sigilo. No modifica ataques ni se aplica automáticamente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 180,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [{ "key": "subtle" }] },
+      "uses": { "value": null, "max": null, "enabled": false },
+      "test": { "self": false, "difficulty": "", "characteristic": "", "skill": { "specialisation": "", "key": "" } },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal021",
+    "name": "Sensor de Rango",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Concede +10 a pruebas de Percepción para detectar objetivos a alcance Medio o Largo. El bono depende de línea de visión y condiciones ambientales y se aplica manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 120,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "traits": { "list": [] },
+      "uses": { "value": null, "max": null, "enabled": false },
+      "test": { "self": false, "difficulty": "", "characteristic": "", "skill": { "specialisation": "", "key": "" } },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal022",
+    "name": "Látigo de Choque",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 3 + Bono de Fuerza, Penetrante 2 y Alcance 2-4 m. En un impacto, el objetivo supera una prueba de Resistencia Desafiante o queda Aturdido hasta el final de su siguiente turno. El alcance y la condición se aplican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 260,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }, { "key": "reach", "value": "2" }, { "key": "inflict", "value": "Aturdido" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "shock",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal023",
+    "name": "Cuchilla Monomolecular",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 3 + Bono de Fuerza, Penetrante 1 y Desgarro 2. Ligera; los efectos de sangrado se resuelven manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 240,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "1" }, { "key": "rend", "value": "2" }, { "key": "lightweight" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal024",
+    "name": "Espada Sierra Estándar",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 4 + Bono de Fuerza y Penetrante 2. Brutalidad según la regla de la mesa; el rasgo Defensiva concede la ventaja defensiva nativa contra ataques cuerpo a cuerpo.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 200,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }, { "key": "defensive" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "chain",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal025",
+    "name": "Daga de Sigilo",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 2 + Bono de Fuerza y Penetrante 1. Sutil y ligera; un impacto limpio puede causar Sangrado, aplicado manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 0 },
+      "cost": 90,
+      "quantity": 1,
+      "availability": "scarce",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "2", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "1" }, { "key": "lightweight" }, { "key": "subtle" }, { "key": "inflict", "value": "Sangrado" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal026",
+    "name": "Garra de Combate Dual",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 3 + Bono de Fuerza y Penetrante 2. La opción de realizar un segundo golpe requiere una acción y resolución separadas por el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 280,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }, { "key": "defensive" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "oneHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal027",
+    "name": "Bastón de Impulso",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 3 + Bono de Fuerza, Penetrante 2 y dos manos. El empuje se resuelve manualmente; el rasgo Defensiva concede la ventaja defensiva nativa contra ataques cuerpo a cuerpo.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 240,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "3", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }, { "key": "defensive" }, { "key": "twohanded" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "twoHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal028",
+    "name": "Red de Filamentos",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 1, sin Penetrante, alcance corto y una carga. Un impacto apresará al objetivo hasta que supere una prueba apropiada; resolver la condición y el alcance extendido manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 180,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "1", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "reach", "value": "2" }, { "key": "inflict", "value": "Apresado" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "grenadesExplosives",
+      "spec": "thrown",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "short",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 1 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal029",
+    "name": "Hacha Pesada de Asalto",
+    "type": "weapon",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil IM provisional: daño base 6 + Bono de Fuerza, Penetrante 4 y Pesada 2. Brutalidad y penalizadores de movimiento se aplican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 4 },
+      "cost": 500,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "6", "characteristic": "str", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "4" }, { "key": "heavy", "value": "2" }, { "key": "twohanded" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "melee",
+      "category": "mundane",
+      "spec": "twoHanded",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 1, "current": 0 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal030",
+    "name": "Pistola de Fusión",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 5, alcance Muy corto (representado como Corto por el sistema), cargador de 3. Salvo Tiro único; Penetrante 3 (Pen. Alta), Pistola y Cercanía. El alcance a quemarropa y el efecto de Cercanía se adjudican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 1 },
+      "cost": 400,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "5", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "3" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "melta",
+      "spec": "pistol",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "short",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 3, "current": 3 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal031",
+    "name": "Lanzallamas Ligero",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 4, alcance Corto, cargador de 6. Salvo Cono; Pen. Baja y Área. La plantilla de cono y la resolución de impactos múltiples se gestionan manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 2 },
+      "cost": 250,
+      "quantity": 1,
+      "availability": "rare",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "short",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 6, "current": 6 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal032",
+    "name": "Cañón de Plasma Estable",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 6, alcance Largo, cargador de 4. Salvo Pesada; Penetrante 2 (Pen. Alta), Energía y Fiable. Los efectos de energía adicionales se adjudican manualmente.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 4 },
+      "cost": 750,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "6", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "penetrating", "value": "2" }, { "key": "heavy", "value": "1" }, { "key": "reliable" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "long",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 4, "current": 4 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal033",
+    "name": "Lanzador Pesado Polivalente",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 5, alcance Muy largo, cargador de 2. Salvo Pesada; Penetración variable según ojiva. Las ojivas, su área y su penetración se eligen y resuelven manualmente con el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 5 },
+      "cost": 850,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "5", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [{ "key": "heavy", "value": "2" }] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "longGun",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "extreme",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 2, "current": 2 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  },
+  {
+    "_id": "aeldariarsenal034",
+    "name": "Proyector de Ondas / Vórtice",
+    "type": "weapon",
+    "img": "icons/svg/crossbow.svg",
+    "system": {
+      "notes": {
+        "player": "<p>Perfil homebrew provisional: daño base 4, alcance Medio, cargador de 3. Salvo Especial; Penetración Exótica y Dispersión. El tipo de daño, la penetración y el área se determinan manualmente por el DJ.</p>",
+        "gm": ""
+      },
+      "encumbrance": { "value": 3 },
+      "cost": 800,
+      "quantity": 1,
+      "availability": "exotic",
+      "equipped": { "value": false, "force": false },
+      "damage": { "base": "4", "characteristic": "", "SL": true, "ignoreAP": false },
+      "traits": { "list": [] },
+      "ammo": { "uuid": "", "id": "", "name": "" },
+      "ammoCost": 0,
+      "attackType": "ranged",
+      "category": "specialised",
+      "spec": "engineering",
+      "skillOverride": { "value": "", "spec": "" },
+      "range": "medium",
+      "rangeModifier": { "value": 0, "override": "" },
+      "mag": { "value": 3, "current": 3 },
+      "mods": { "list": [] },
+      "slots": { "value": 0, "list": [] }
+    },
+    "effects": [],
+    "flags": {}
+  }
+]
